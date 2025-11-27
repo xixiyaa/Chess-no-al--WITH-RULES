@@ -1,0 +1,9 @@
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/Experimental.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/Nightly.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/Continuous.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/NightlyMemoryCheck.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/demo.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/PACKAGE.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/ZERO_CHECK.dir

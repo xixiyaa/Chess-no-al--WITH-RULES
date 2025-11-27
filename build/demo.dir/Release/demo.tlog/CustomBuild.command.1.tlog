@@ -1,0 +1,10 @@
+^C:\USERS\13507\DESKTOP\CHESS-ADD-MOVES\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/13507/Desktop/Chess-add-moves -BC:/Users/13507/Desktop/Chess-add-moves/build --check-stamp-file C:/Users/13507/Desktop/Chess-add-moves/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
